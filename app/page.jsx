@@ -247,7 +247,7 @@ export default function ProductCatalog() {
   const [products, setProducts] = useState([]);
   const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [isAdmin, setIsAdmin] = useState(true);
+  const [isAdmin, setIsAdmin] = useState(false);
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("全部");
   const [seasonFilter, setSeasonFilter] = useState("全部");
